@@ -120,17 +120,15 @@ h1, h2, h3 {
     padding: 10px 25px;
     cursor: pointer;
     transition: ease 0.3s;
+    color: #fff;
+    font-weight: bold;
 }
 
 .hero-btn:hover {
     background-color: #5c9bff;
 }
 
-.hero-btn a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: bold;
-}
+
 
 .image img {
     width: 100%;
@@ -247,17 +245,15 @@ h1, h2, h3 {
     border-radius: 5px;
     cursor: pointer;
     transition: ease 0.3s;
+    color: #fff;
+    font-weight: bold;
 }
 
 .cta-btn:hover {
     background-color: #5c9bff;
 }
 
-.cta-btn a {
-    color: #F9FAF8;
-    text-decoration: none;
-    font-weight: bold;
-}
+
 
 /* FOOTER SECTION */
 footer {
